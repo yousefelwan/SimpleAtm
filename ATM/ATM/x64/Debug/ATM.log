@@ -1,0 +1,4 @@
+﻿  ATM.cpp
+D:\الاكواد هياكل\ATM\ATM\ATM.cpp(54,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+D:\الاكواد هياكل\ATM\ATM\ATM.cpp(206,1): warning C4715: 'DepositBalanceToClientBy': not all control paths return a value
+  ATM.vcxproj -> D:\الاكواد هياكل\ATM\x64\Debug\ATM.exe
